@@ -4,11 +4,15 @@
  */
 var maxSubArray = function(nums) {
     let i =sum=0;
-    let max=-Infinity;
+    let max=nums[0];
     for(i;i<nums.length;i++){
         sum=sum+nums[i];
-        if(sum>max)max=sum;
-        if(sum<0)sum=0;
+        if(sum>max){
+            max=sum;
+        }
+        if(sum<0){
+            sum=0
+        }
     }
     return max;
 };
